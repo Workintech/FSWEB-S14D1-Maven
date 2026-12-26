@@ -47,7 +47,7 @@ public class MainTest {
     @Test
     public void testCircleAccessModifiers() throws NoSuchFieldException {
         Field radiusField = circle.getClass().getDeclaredField("radius");
-        assertEquals(radiusField.getModifiers(), 2);
+        assertEquals(2, radiusField.getModifiers());
     }
 
     @DisplayName("Circle sınıf değişkenleri doğru type a sahip mi ?")
@@ -66,7 +66,7 @@ public class MainTest {
     @Test
     public void testCylinderAccessModifiers() throws NoSuchFieldException {
         Field heightField = cylinder.getClass().getDeclaredField("height");
-        assertEquals(heightField.getModifiers(), 2);
+        assertEquals(2, heightField.getModifiers());
     }
 
     @DisplayName("Cylinder sınıfı ve değişkenleri doğru type a sahip mi ?")
@@ -86,9 +86,9 @@ public class MainTest {
     @Test
     public void testRectangleAccessModifiers() throws NoSuchFieldException {
         Field widthField = rectangle.getClass().getDeclaredField("width");
-        assertEquals(widthField.getModifiers(), 2);
+        assertEquals(2, widthField.getModifiers());
         Field lengthField = rectangle.getClass().getDeclaredField("length");
-        assertEquals(lengthField.getModifiers(), 2);
+        assertEquals(2, lengthField.getModifiers());
     }
 
     @DisplayName("Rectangle sınıf değişkenleri doğru type a sahip mi ?")
@@ -101,14 +101,14 @@ public class MainTest {
     @DisplayName("getArea methodu Rectangle sınıfında doğru çalışıyor mu?")
     @Test
     public void testGetAreaRectangle() throws NoSuchFieldException {
-        assertEquals(String.format(Locale.US, "%.2f", rectangle.getArea()), "2.00");
+        assertEquals("2.00", String.format(Locale.US, "%.2f", rectangle.getArea()));
     }
 
     @DisplayName("Cuboid sınıf değişkenleri doğru access modifier a sahip mi ?")
     @Test
     public void testCuboidAccessModifiers() throws NoSuchFieldException {
         Field widthField = cuboid.getClass().getDeclaredField("height");
-        assertEquals(widthField.getModifiers(), 2);
+        assertEquals(2, widthField.getModifiers());
     }
 
     @DisplayName("Cuboid sınıf değişkenleri doğru type a sahip mi ?")
@@ -121,18 +121,18 @@ public class MainTest {
     @DisplayName("getVolume methodu Cuboid sınıfında doğru çalışıyor mu?")
     @Test
     public void testGetVolumeRectangle() throws NoSuchFieldException {
-        assertEquals(String.format(Locale.US, "%.2f", cuboid.getVolume()), "6.00");
+        assertEquals("6.00", String.format(Locale.US, "%.2f", cuboid.getVolume()));
     }
 
     @DisplayName("Employee sınıf değişkenleri doğru access modifier a sahip mi ?")
     @Test
     public void testEmployeeAccessModifiers() throws NoSuchFieldException {
         Field idField = employee.getClass().getDeclaredField("id");
-        assertEquals(idField.getModifiers(), 2);
+        assertEquals(2, idField.getModifiers());
         Field nameField = employee.getClass().getDeclaredField("name");
-        assertEquals(nameField.getModifiers(), 2);
+        assertEquals(2, nameField.getModifiers());
         Field salaryField = employee.getClass().getDeclaredField("salary");
-        assertEquals(salaryField.getModifiers(), 2);
+        assertEquals(2, salaryField.getModifiers());
     }
 
     @DisplayName("Employee sınıf değişkenleri doğru type a sahip mi ?")
